@@ -6,6 +6,17 @@
 Changelog
 =========
 
+.. _changelog-1-0-1:
+
+1.0.1
+=====
+
+Documentation-only release, no functional changes.
+
+*  Added this changelog page
+*  Documentation is now rendered on
+   `docs.typo3.org <https://docs.typo3.org/p/ueberbit/shorturls/main/en-us/>`__
+
 .. _changelog-1-0-0:
 
 1.0.0
